@@ -49,7 +49,7 @@
 }
 
 * {
-  bsbox-sizing: border-box;
+  border: border-box;
   margin: 0;
   padding: 0;
 }
@@ -82,4 +82,25 @@ img,
 picture {
   max-width: 100%;
   display: block;
+}
+
+.button {
+  cursor: pointer;
+  background-color: var(--grey-700);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font: inherit;
+  font-weight: 700;
+  text-align: center;
+  display: block;
+  width: 100%;
+  padding: var(--space-150);
+
+  &:hover,
+  &:focus {
+    background-color: var(--green);
+    color: var(--grey-900);
+  }
 }
