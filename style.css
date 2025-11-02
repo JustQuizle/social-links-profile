@@ -46,6 +46,8 @@
   --text-preset-2: 14px;
 
   --line-height-1: 1.5;
+
+  --max-width: 375px;
 }
 
 * {
@@ -82,6 +84,20 @@ img,
 picture {
   max-width: 100%;
   display: block;
+}
+
+.flow > * + * {
+  margin-block-start: var(--flow-space, var(--space-300));
+}
+
+.challenge__wrapper {
+  --max-child-width: var(--max-width, 320px);
+
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: var(--space-300)
+    max(var(--space-300), calc(50% - var(--max-child-width) / 2));
 }
 
 .button {
